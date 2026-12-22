@@ -1,0 +1,1 @@
+PASS: canvas, synthetic warning, selection, opacity, parent-to-MPR focus, second region, no JS errors

@@ -1,0 +1,198 @@
+test_checkpoint_hash_rejects_unrecognized_file (test_caries.CariesTests.test_checkpoint_hash_rejects_unrecognized_file) ... Creating new Ultralytics Settings v0.0.6 file ✅ 
+View Ultralytics Settings with 'yolo settings' or at '/home/agent/.config/Ultralytics/settings.json'
+Update Settings with 'yolo settings key=value', i.e. 'yolo settings runs_dir=path/to/dir'. For help see https://docs.ultralytics.com/quickstart/#ultralytics-settings.
+ok
+test_explicit_view_and_patient_guard (test_caries.CariesTests.test_explicit_view_and_patient_guard) ... ok
+test_mask_and_dicom_roundtrip (test_caries.CariesTests.test_mask_and_dicom_roundtrip) ... ok
+test_mask_shape_and_scores_guard (test_caries.CariesTests.test_mask_shape_and_scores_guard) ... ok
+test_no_detection_is_not_negative (test_caries.CariesTests.test_no_detection_is_not_negative) ... ok
+test_mask_import (test_extended.Extended.test_mask_import) ... ok
+test_pano_source_binding (test_extended.Extended.test_pano_source_binding) ... ok
+test_seg_and_sr_roundtrip (test_extended.Extended.test_seg_and_sr_roundtrip) ... ok
+test_wrong_geometry_and_count_rejected (test_extended.Extended.test_wrong_geometry_and_count_rejected) ... ok
+test_complete_manifest_and_duplicate (test_orchestrator.Queue.test_complete_manifest_and_duplicate) ... /home/agent/.local/lib/python3.12/site-packages/pynetdicom/transport.py:449: ResourceWarning: unclosed <socket.socket fd=4, family=2, type=1, proto=0, laddr=('0.0.0.0', 36787)>
+  self.socket = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_dashboard_http (test_orchestrator.Queue.test_dashboard_http) ... ok
+test_restart_and_auto_retry_bound (test_orchestrator.Queue.test_restart_and_auto_retry_bound) ... ok
+test_unregistered_receive_and_unsupported_view (test_orchestrator.Queue.test_unregistered_receive_and_unsupported_view) ... ok
+test_explicit_view_and_registered_manifest (test_orthanc_bridge.Bridge.test_explicit_view_and_registered_manifest) ... ok
+test_only_local_and_safe_ids (test_orthanc_bridge.Bridge.test_only_local_and_safe_ids) ... ok
+test_source_guard (test_orthanc_bridge.Bridge.test_source_guard) ... ok
+test_reject_real_identity (test_pipeline.Pipeline.test_reject_real_identity) ... ok
+test_roundtrip (test_pipeline.Pipeline.test_roundtrip) ... ok
+test_identity_and_geometry (test_research_cbct.ResearchTests.test_identity_and_geometry) ... ok
+test_layers_independent (test_research_cbct.ResearchTests.test_layers_independent) ... ok
+test_overlap_metric (test_research_cbct.ResearchTests.test_overlap_metric) ... ok
+test_reject_unpinned_source (test_research_cbct.ResearchTests.test_reject_unpinned_source) ... ok
+test_fdi_mapping_and_mask_fusion (test_toothseg.ToothSegTests.test_fdi_mapping_and_mask_fusion) ... ok
+test_missing_checkpoint (test_toothseg.ToothSegTests.test_missing_checkpoint) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 7.584s
+
+OK
+
+--- DENTALSEGMENTATOR REEL ---
+/home/agent/.local/lib/python3.12/site-packages/nnunetv2/utilities/plans_handling/plans_handler.py:37: UserWarning: Detected old nnU-Net plans format. Attempting to reconstruct network architecture parameters. If this fails, rerun nnUNetv2_plan_experiment for your dataset. If you use a custom architecture, please downgrade nnU-Net to the version you implemented this or update your implementation + plans.
+  warnings.warn("Detected old nnU-Net plans format. Attempting to reconstruct network architecture "
+nnUNet_raw is not defined and nnU-Net can only be used on data for which preprocessed files are already present on your system. nnU-Net cannot be used for experiment planning and preprocessing like this. If this is not intended, please read documentation/setting_up_paths.md for information on how to set this up properly.
+nnUNet_preprocessed is not defined and nnU-Net can not be used for preprocessing or training. If this is not intended, please read documentation/setting_up_paths.md for information on how to set this up.
+nnUNet_results is not defined and nnU-Net cannot be used for training or inference. If this is not intended behavior, please read documentation/setting_up_paths.md for information on how to set this up.
+perform_everything_on_device=True is only supported for cuda devices! Setting this to False
+preprocessing
+old shape: (115, 172, 115), new_shape: [ 90 193  90], old_spacing: [np.float64(0.3499999940395355), np.float64(0.3499999940395355), np.float64(0.3499999940395355)], new_spacing: [0.4492189884185791, 0.31200000643730164, 0.4492189884185791], fn_data: functools.partial(<function resample_data_or_seg_to_shape at 0x7f12922a2a20>, is_seg=False, order=3, order_z=0, force_separate_z=None)
+predicting
+Input shape: torch.Size([1, 90, 193, 90])
+step_size: 0.5
+mirror_axes: None
+n_steps 2, image size is torch.Size([128, 193, 112]), tile_size [128, 160, 112], tile_step_size 0.5
+steps:
+[[0], [0, 33], [0]]
+move image to device cpu
+preallocating results arrays on device cpu
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:09<00:09,  9.65s/it]100%|██████████| 2/2 [00:17<00:00,  8.73s/it]100%|██████████| 2/2 [00:17<00:00,  8.87s/it]
+Prediction done
+resampling to original shape
+
+--- TOOTHSEG TUILE OFFICIELLE: PAS DE SORTIE ---
+nnUNet_raw is not defined and nnU-Net can only be used on data for which preprocessed files are already present on your system. nnU-Net cannot be used for experiment planning and preprocessing like this. If this is not intended, please read documentation/setting_up_paths.md for information on how to set this up properly.
+nnUNet_preprocessed is not defined and nnU-Net can not be used for preprocessing or training. If this is not intended, please read documentation/setting_up_paths.md for information on how to set this up.
+nnUNet_results is not defined and nnU-Net cannot be used for training or inference. If this is not intended behavior, please read documentation/setting_up_paths.md for information on how to set this up.
+perform_everything_on_device=True is only supported for cuda devices! Setting this to False
+preprocessing
+old shape: (172, 115, 115), new_shape: [201 134 134], old_spacing: [np.float64(0.3499999940395355), np.float64(0.3499999940395355), np.float64(0.3499999940395355)], new_spacing: [0.3, 0.3, 0.3], fn_data: functools.partial(<function resample_torch_fornnunet at 0x7f38e16480e0>, is_seg=False, force_separate_z=False, memefficient_seg_resampling=False)
+predicting
+Input shape: torch.Size([1, 201, 134, 134])
+step_size: 0.5
+mirror_axes: None
+n_steps 1, image size is torch.Size([256, 256, 256]), tile_size [256, 256, 256], tile_step_size 0.5
+steps:
+[[0], [0], [0]]
+move image to device cpu
+preallocating results arrays on device cpu
+  0%|          | 0/1 [00:00<?, ?it/s]
+--- TOOTHSEG SEMANTIQUE CPU EXPERIMENTAL ---
+nnUNet_raw is not defined and nnU-Net can only be used on data for which preprocessed files are already present on your system. nnU-Net cannot be used for experiment planning and preprocessing like this. If this is not intended, please read documentation/setting_up_paths.md for information on how to set this up properly.
+nnUNet_preprocessed is not defined and nnU-Net can not be used for preprocessing or training. If this is not intended, please read documentation/setting_up_paths.md for information on how to set this up.
+nnUNet_results is not defined and nnU-Net cannot be used for training or inference. If this is not intended behavior, please read documentation/setting_up_paths.md for information on how to set this up.
+perform_everything_on_device=True is only supported for cuda devices! Setting this to False
+Experimental CPU tile size: [80, 160, 160]
+preprocessing
+old shape: (172, 115, 115), new_shape: [201 134 134], old_spacing: [np.float64(0.3499999940395355), np.float64(0.3499999940395355), np.float64(0.3499999940395355)], new_spacing: [0.3, 0.3, 0.3], fn_data: functools.partial(<function resample_torch_fornnunet at 0x7f1bfd770180>, is_seg=False, force_separate_z=False, memefficient_seg_resampling=False)
+predicting
+Input shape: torch.Size([1, 201, 134, 134])
+step_size: 0.5
+mirror_axes: None
+n_steps 5, image size is torch.Size([201, 160, 160]), tile_size [80, 160, 160], tile_step_size 0.5
+steps:
+[[0, 30, 60, 91, 121], [0], [0]]
+move image to device cpu
+preallocating results arrays on device cpu
+  0%|          | 0/5 [00:00<?, ?it/s] 20%|██        | 1/5 [00:07<00:28,  7.02s/it] 40%|████      | 2/5 [00:14<00:21,  7.09s/it] 60%|██████    | 3/5 [00:21<00:14,  7.20s/it] 80%|████████  | 4/5 [00:28<00:07,  7.15s/it]100%|██████████| 5/5 [00:35<00:00,  6.92s/it]100%|██████████| 5/5 [00:35<00:00,  7.02s/it]
+Prediction done
+resampling to original shape
+
+--- METRIQUES REALISEES ---
+{
+  "case": "STS-3D-Tooth ROI_L_017",
+  "license": "CC BY 4.0",
+  "clinical_use": false,
+  "source_is_research_roi": true,
+  "spacing_mm": [
+    0.3499999940395355,
+    0.3499999940395355,
+    0.3499999940395355
+  ],
+  "size": [
+    115,
+    115,
+    172
+  ],
+  "anatomy": {
+    "Cr\u00e2ne / maxillaire": 166332,
+    "Mandibule": 137203,
+    "Dents sup\u00e9rieures": 59456,
+    "Dents inf\u00e9rieures": 59357,
+    "Canal mandibulaire": 0
+  },
+  "reference_labels": [
+    0,
+    1,
+    2
+  ],
+  "dental_tooth_foreground": {
+    "predicted_voxels": 118813,
+    "reference_voxels": 172216,
+    "intersection": 116259,
+    "dice": 0.7989513072580395,
+    "precision": 0.9785040357536633,
+    "recall": 0.6750766479305059
+  },
+  "toothseg_semantic": {
+    "mode": "experimental CPU tile size, semantic branch only, not self-corrected instance segmentation",
+    "candidate_fdi": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+    ],
+    "comparison": {
+      "predicted_voxels": 86945,
+      "reference_voxels": 172216,
+      "intersection": 85867,
+      "dice": 0.6626537171873854,
+      "precision": 0.9876013571798263,
+      "recall": 0.4986005946021276
+    },
+    "anatomical_agreement": {
+      "predicted_voxels": 86945,
+      "reference_voxels": 118813,
+      "intersection": 84211,
+      "dice": 0.8185441149311327,
+      "precision": 0.9685548335154408,
+      "recall": 0.7087692424229672
+    }
+  },
+  "pathology_3d": "not evaluated",
+  "treatment_plan": "not generated",
+  "human_review": {
+    "state": "required",
+    "items": [
+      "V\u00e9rifier la g\u00e9om\u00e9trie et la visibilit\u00e9 des structures sur les coupes originales.",
+      "V\u00e9rifier les contours anatomiques et les diff\u00e9rences entre mod\u00e8les.",
+      "V\u00e9rifier toute num\u00e9rotation candidate sur le volume original ; la branche s\u00e9mantique seule ne suffit pas.",
+      "Aucune d\u00e9tection de pathologie 3D ni \u00e9valuation th\u00e9rapeutique r\u00e9alis\u00e9e."
+    ]
+  }
+}
+--- VIEWER ---
+Chromium 131 : chargement des quatre couches, changement sagittal, curseur, case référence, aucune largeur excédentaire en viewport 390px. Capture contrôlée visuellement. Préparation NIfTI reproduite exactement.

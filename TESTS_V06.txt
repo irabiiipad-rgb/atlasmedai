@@ -1,0 +1,363 @@
+test_checkpoint_hash_rejects_unrecognized_file (test_caries.CariesTests.test_checkpoint_hash_rejects_unrecognized_file) ... ok
+test_explicit_view_and_patient_guard (test_caries.CariesTests.test_explicit_view_and_patient_guard) ... ok
+test_mask_and_dicom_roundtrip (test_caries.CariesTests.test_mask_and_dicom_roundtrip) ... ok
+test_mask_shape_and_scores_guard (test_caries.CariesTests.test_mask_shape_and_scores_guard) ... ok
+test_no_detection_is_not_negative (test_caries.CariesTests.test_no_detection_is_not_negative) ... ok
+test_mask_import (test_extended.Extended.test_mask_import) ... ok
+test_pano_source_binding (test_extended.Extended.test_pano_source_binding) ... ok
+test_seg_and_sr_roundtrip (test_extended.Extended.test_seg_and_sr_roundtrip) ... ok
+test_wrong_geometry_and_count_rejected (test_extended.Extended.test_wrong_geometry_and_count_rejected) ... ok
+test_complete_manifest_and_duplicate (test_orchestrator.Queue.test_complete_manifest_and_duplicate) ... /home/agent/.local/lib/python3.12/site-packages/pynetdicom/transport.py:449: ResourceWarning: unclosed <socket.socket fd=4, family=2, type=1, proto=0, laddr=('0.0.0.0', 34517)>
+  self.socket = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_dashboard_http (test_orchestrator.Queue.test_dashboard_http) ... ok
+test_restart_and_auto_retry_bound (test_orchestrator.Queue.test_restart_and_auto_retry_bound) ... ok
+test_unregistered_receive_and_unsupported_view (test_orchestrator.Queue.test_unregistered_receive_and_unsupported_view) ... ok
+test_explicit_view_and_registered_manifest (test_orthanc_bridge.Bridge.test_explicit_view_and_registered_manifest) ... ok
+test_only_local_and_safe_ids (test_orthanc_bridge.Bridge.test_only_local_and_safe_ids) ... ok
+test_source_guard (test_orthanc_bridge.Bridge.test_source_guard) ... ok
+test_reject_real_identity (test_pipeline.Pipeline.test_reject_real_identity) ... ok
+test_roundtrip (test_pipeline.Pipeline.test_roundtrip) ... ok
+test_fdi_mapping_and_mask_fusion (test_toothseg.ToothSegTests.test_fdi_mapping_and_mask_fusion) ... ok
+test_missing_checkpoint (test_toothseg.ToothSegTests.test_missing_checkpoint) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 8.440s
+
+OK
+
+--- ORTHANC REEL ---
+/home/agent/.local/lib/python3.12/site-packages/nnunetv2/utilities/plans_handling/plans_handler.py:37: UserWarning: Detected old nnU-Net plans format. Attempting to reconstruct network architecture parameters. If this fails, rerun nnUNetv2_plan_experiment for your dataset. If you use a custom architecture, please downgrade nnU-Net to the version you implemented this or update your implementation + plans.
+  warnings.warn("Detected old nnU-Net plans format. Attempting to reconstruct network architecture "
+nnUNet_raw is not defined and nnU-Net can only be used on data for which preprocessed files are already present on your system. nnU-Net cannot be used for experiment planning and preprocessing like this. If this is not intended, please read documentation/setting_up_paths.md for information on how to set this up properly.
+nnUNet_preprocessed is not defined and nnU-Net can not be used for preprocessing or training. If this is not intended, please read documentation/setting_up_paths.md for information on how to set this up.
+nnUNet_results is not defined and nnU-Net cannot be used for training or inference. If this is not intended behavior, please read documentation/setting_up_paths.md for information on how to set this up.
+perform_everything_on_device=True is only supported for cuda devices! Setting this to False
+preprocessing
+old shape: (128, 12, 128), new_shape: [142  19 142], old_spacing: [np.float64(0.5), np.float64(0.5), np.float64(0.5)], new_spacing: [0.4492189884185791, 0.31200000643730164, 0.4492189884185791], fn_data: functools.partial(<function resample_data_or_seg_to_shape at 0x7f0103fb2b60>, is_seg=False, order=3, order_z=0, force_separate_z=None)
+predicting
+Input shape: torch.Size([1, 142, 19, 142])
+step_size: 0.5
+mirror_axes: None
+n_steps 4, image size is torch.Size([142, 160, 142]), tile_size [128, 160, 112], tile_step_size 0.5
+steps:
+[[0, 14], [0], [0, 30]]
+move image to device cpu
+preallocating results arrays on device cpu
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:05<00:16,  5.66s/it] 50%|█████     | 2/4 [00:11<00:11,  5.67s/it] 75%|███████▌  | 3/4 [00:17<00:05,  5.75s/it]100%|██████████| 4/4 [00:23<00:00,  5.87s/it]100%|██████████| 4/4 [00:23<00:00,  5.81s/it]
+Prediction done
+resampling to original shape
+Overriding model.yaml nc=80 with nc=2
+{
+  "orthanc_version": "1.12.8",
+  "plugins": [
+    "explorer.js",
+    "dicom-web",
+    "ohif"
+  ],
+  "clinical_use": false,
+  "jobs": [
+    {
+      "route": "CT \u2192 DentalSegmentator",
+      "state": "delivered",
+      "source_count": 12,
+      "result_count": 14,
+      "elapsed_seconds": 31.963,
+      "study_uid": "1.2.826.0.1.3680043.8.498.82460153354824039408691746876815502636",
+      "qido_count": 26,
+      "wado_verified": 26,
+      "output_classes": [
+        "1.2.840.10008.5.1.4.1.1.66.4",
+        "1.2.840.10008.5.1.4.1.1.7",
+        "1.2.840.10008.5.1.4.1.1.88.33"
+      ],
+      "source_and_results_same_study": true
+    },
+    {
+      "route": "2D bitewing \u2192 Caries AI",
+      "state": "delivered",
+      "source_count": 1,
+      "result_count": 2,
+      "elapsed_seconds": 2.106,
+      "study_uid": "1.2.826.0.1.3680043.8.498.4119389227878048018643527513440634961",
+      "qido_count": 3,
+      "wado_verified": 3,
+      "output_classes": [
+        "1.2.840.10008.5.1.4.1.1.7",
+        "1.2.840.10008.5.1.4.1.1.88.33"
+      ],
+      "source_and_results_same_study": true
+    }
+  ],
+  "dicomweb": {},
+  "ohif": {
+    "/ohif/": {
+      "http": "ok",
+      "html_bytes": 4814
+    },
+    "/ohif/viewer?StudyInstanceUIDs=1.2.826.0.1.3680043.8.498.82460153354824039408691746876815502636": {
+      "http": "ok",
+      "html_bytes": 4814
+    },
+    "script_assets_checked": 3,
+    "browser_rendered": false
+  },
+  "derived_series_rejected": 5,
+  "orthanc_total_instances": 29,
+  "orthanc_studies": 2
+}
+
+--- OHIF NAVIGATEUR ---
+ct {
+  "url": "http://127.0.0.1:37973/ohif/viewer?StudyInstanceUIDs=1.2.826.0.1.3680043.8.498.82460153354824039408691746876815502636",
+  "title": "OHIF Viewer",
+  "text": "Patient\nStudies\n21-Dec-2026\nCT\\OT\\SEG\\SR\n26\nCT\nS:1\n12\nOT\nAtlasMedAI - RESEARCH ONLY\nS:900\n12\nSR\nAtlasMedAI Research SR\nS:902\n1\nSEG\nAtlasMedAI Research SEG\nS:901\n1\n21-Dec-2026\nIO\\OT\\SR\n3\nDec 21, 2026\nI:1 (1/12)\nW:\n2000\nL:\n400\nA\nR",
+  "canvas_count": 1,
+  "successful_dicomweb_responses": 25
+}
+2d {
+  "url": "http://127.0.0.1:37973/ohif/viewer?StudyInstanceUIDs=1.2.826.0.1.3680043.8.498.4119389227878048018643527513440634961",
+  "title": "OHIF Viewer",
+  "text": "Patient\nStudies\n21-Dec-2026\nCT\\OT\\SEG\\SR\n26\n21-Dec-2026\nIO\\OT\\SR\n3\nIO\nS:1\n1\nSR\nAtlasMedAI Research SR\nS:902\n1\nOT\nAtlasMedAI 2D Research SC\nS:900\n1\nDec 21, 2026\n1/1\nW:\n5230\nL:\n3465",
+  "canvas_count": 1,
+  "successful_dicomweb_responses": 51
+}
+
+--- IMPORT SEG & SR ---
+AtlasMedAI - RESEARCH ONLY <button data-state="closed" class="w-full overflow-hidden"><div class="max-w-[160px] overflow-hidden overflow-ellipsis whitespace-nowrap text-left text-[13px] font-normal text-white">AtlasMedAI - RESEARCH ONLY</div></button>
+after Patient
+Studies
+21-Dec-2026
+CT\OT\SEG\SR
+26
+CT
+S:1
+12
+OT
+AtlasMedAI - RESEARCH ONLY
+S:900
+12
+SR
+AtlasMedAI Research SR
+S:902
+1
+SEG
+AtlasMedAI Research SEG
+S:901
+1
+21-Dec-2026
+IO\OT\SR
+3
+Dec 21, 2026
+AtlasMedAI - RESEARCH ONLY
+I:1 (1/12)
+W:
+256
+L:
+128
+FPS
+AtlasMedAI Research SEG <button data-state="closed" class="w-full overflow-hidden"><div class="max-w-[160px] overflow-hidden overflow-ellipsis whitespace-nowrap text-left text-[13px] font-normal text-white">AtlasMedAI Research SEG</div></button>
+after DICOM SEG import
+RecommendedDisplayCIELabValue not found for one or more segments. The default color was used instead.
+Patient
+Studies
+21-Dec-2026
+CT\OT\SEG\SR
+26
+CT
+S:1
+12
+OT
+AtlasMedAI - RESEARCH ONLY
+S:900
+12
+SR
+AtlasMedAI Research SR
+S:902
+1
+SEG
+AtlasMedAI Research SEG
+S:901
+1
+21-Dec-2026
+IO\OT\SR
+3
+Dec 21, 2026
+AtlasMedAI Research SEG
+I:1 (1/12)
+W:
+2000
+L:
+400
+A
+R
+FPS
+Do you want to open this Segmentation?
+No
+Yes
+SEG
+LOAD
+AtlasMedAI Research SR <button data-state="closed" class="w-full overflow-hidden"><div class="max-w-[160px] overflow-hidden overflow-ellipsis whitespace-nowrap text-left text-[13px] font-normal text-white">AtlasMedAI Research SR</div></button>
+after Patient
+Studies
+21-Dec-2026
+CT\OT\SEG\SR
+26
+CT
+S:1
+12
+OT
+AtlasMedAI - RESEARCH ONLY
+S:900
+12
+SR
+AtlasMedAI Research SR
+S:902
+1
+SEG
+AtlasMedAI Research SEG
+S:901
+1
+21-Dec-2026
+IO\OT\SR
+3
+1. AtlasMedAI research processing report
+RESEARCH ONLY. NOT A DIAGNOSIS. Synthetic input. Unverified output. unvalidated models on synthetic input DentalSegmentator: Upper Skull - 25 foreground voxels (technical count only) DentalSegmentator: Mandible - 739 foreground voxels (technical count only) DentalSegmentator: Lower Teeth - 1 foreground voxels (technical count only)
+errors []
+after yes Patient
+Studies
+21-Dec-2026
+CT\OT\SEG\SR
+26
+CT
+S:1
+12
+SR
+AtlasMedAI Research SR
+S:902
+1
+OT
+AtlasMedAI - RESEARCH ONLY
+S:900
+12
+SEG
+AtlasMedAI Research SEG
+S:901
+1
+21-Dec-2026
+IO\OT\SR
+3
+Dec 21, 2026
+I:1 (1/12)
+W:
+2000
+L:
+400
+A
+R
+after scroll Patient
+Studies
+21-Dec-2026
+CT\OT\SEG\SR
+26
+CT
+S:1
+12
+SR
+AtlasMedAI Research SR
+S:902
+1
+OT
+AtlasMedAI - RESEARCH ONLY
+S:900
+12
+SEG
+AtlasMedAI Research SEG
+S:901
+1
+21-Dec-2026
+IO\OT\SR
+3
+Dec 21, 2026
+I:2 (2/12)
+W:
+2000
+L:
+400
+A
+R
+errors []
+
+--- RAPPORT FINAL ---
+{
+  "orthanc_version": "1.12.8",
+  "plugins": [
+    "explorer.js",
+    "dicom-web",
+    "ohif"
+  ],
+  "clinical_use": false,
+  "jobs": [
+    {
+      "route": "CT \u2192 DentalSegmentator",
+      "state": "delivered",
+      "source_count": 12,
+      "result_count": 14,
+      "elapsed_seconds": 31.963,
+      "study_uid": "1.2.826.0.1.3680043.8.498.82460153354824039408691746876815502636",
+      "qido_count": 26,
+      "wado_verified": 26,
+      "output_classes": [
+        "1.2.840.10008.5.1.4.1.1.66.4",
+        "1.2.840.10008.5.1.4.1.1.7",
+        "1.2.840.10008.5.1.4.1.1.88.33"
+      ],
+      "source_and_results_same_study": true
+    },
+    {
+      "route": "2D bitewing \u2192 Caries AI",
+      "state": "delivered",
+      "source_count": 1,
+      "result_count": 2,
+      "elapsed_seconds": 2.106,
+      "study_uid": "1.2.826.0.1.3680043.8.498.4119389227878048018643527513440634961",
+      "qido_count": 3,
+      "wado_verified": 3,
+      "output_classes": [
+        "1.2.840.10008.5.1.4.1.1.7",
+        "1.2.840.10008.5.1.4.1.1.88.33"
+      ],
+      "source_and_results_same_study": true
+    }
+  ],
+  "dicomweb": {
+    "qido_verified_objects": 29,
+    "wado_verified_objects": 29,
+    "output_pixel_equality_verified": true
+  },
+  "ohif": {
+    "/ohif/": {
+      "http": "ok",
+      "html_bytes": 4814
+    },
+    "/ohif/viewer?StudyInstanceUIDs=1.2.826.0.1.3680043.8.498.82460153354824039408691746876815502636": {
+      "http": "ok",
+      "html_bytes": 4814
+    },
+    "script_assets_checked": 3,
+    "browser_rendered": true,
+    "ct_source_rendered": true,
+    "intraoral_source_rendered": true,
+    "ct_sc_rendered": true,
+    "intraoral_sc_rendered": true,
+    "ct_seg_overlay_visually_verified": true,
+    "ct_sr_rendered": true,
+    "intraoral_sr_rendered": true,
+    "browser": "Chromium 131",
+    "seg_color_note": "OHIF default colors used; RecommendedDisplayCIELabValue absent"
+  },
+  "derived_series_rejected": 5,
+  "orthanc_total_instances": 29,
+  "orthanc_studies": 2
+}

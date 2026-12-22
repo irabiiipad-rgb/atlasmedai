@@ -1,0 +1,12 @@
+{
+  "clinical_use": false,
+  "data_kind": "external_research_prediction",
+  "modality": "cbct_3d",
+  "source_sha256": "78268044049b45519f3216f1e14c026ead12ecacc4646c7249d88e27743da3a9",
+  "class": "periapical_lesion_3d",
+  "model": "",
+  "model_sha256": "",
+  "rights_reference": "",
+  "mask": "external_binary_mask.nii.gz",
+  "mask_sha256": ""
+}

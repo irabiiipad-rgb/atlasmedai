@@ -1,0 +1,13 @@
+test_mask_import (test_extended.Extended.test_mask_import) ... ok
+test_pano_source_binding (test_extended.Extended.test_pano_source_binding) ... ok
+test_seg_and_sr_roundtrip (test_extended.Extended.test_seg_and_sr_roundtrip) ... ok
+test_wrong_geometry_and_count_rejected (test_extended.Extended.test_wrong_geometry_and_count_rejected) ... ok
+test_reject_real_identity (test_pipeline.Pipeline.test_reject_real_identity) ... ok
+test_roundtrip (test_pipeline.Pipeline.test_roundtrip) ... ok
+test_fdi_mapping_and_mask_fusion (test_toothseg.ToothSegTests.test_fdi_mapping_and_mask_fusion) ... ok
+test_missing_checkpoint (test_toothseg.ToothSegTests.test_missing_checkpoint) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 3.131s
+
+OK

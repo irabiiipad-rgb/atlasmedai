@@ -1,0 +1,41 @@
+test_checkpoint_hash_rejects_unrecognized_file (test_caries.CariesTests.test_checkpoint_hash_rejects_unrecognized_file) ... ok
+test_explicit_view_and_patient_guard (test_caries.CariesTests.test_explicit_view_and_patient_guard) ... ok
+test_mask_and_dicom_roundtrip (test_caries.CariesTests.test_mask_and_dicom_roundtrip) ... ok
+test_mask_shape_and_scores_guard (test_caries.CariesTests.test_mask_shape_and_scores_guard) ... ok
+test_no_detection_is_not_negative (test_caries.CariesTests.test_no_detection_is_not_negative) ... ok
+test_mask_import (test_extended.Extended.test_mask_import) ... ok
+test_pano_source_binding (test_extended.Extended.test_pano_source_binding) ... ok
+test_seg_and_sr_roundtrip (test_extended.Extended.test_seg_and_sr_roundtrip) ... ok
+test_wrong_geometry_and_count_rejected (test_extended.Extended.test_wrong_geometry_and_count_rejected) ... ok
+test_actual_case_surface_report (test_mesh_viewer.MeshViewerTests.test_actual_case_surface_report) ... ok
+test_empty_label (test_mesh_viewer.MeshViewerTests.test_empty_label) ... ok
+test_physical_geometry (test_mesh_viewer.MeshViewerTests.test_physical_geometry) ... ok
+test_complete_manifest_and_duplicate (test_orchestrator.Queue.test_complete_manifest_and_duplicate) ... /home/agent/.local/lib/python3.12/site-packages/pynetdicom/transport.py:449: ResourceWarning: unclosed <socket.socket fd=4, family=2, type=1, proto=0, laddr=('0.0.0.0', 32925)>
+  self.socket = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_dashboard_http (test_orchestrator.Queue.test_dashboard_http) ... ok
+test_restart_and_auto_retry_bound (test_orchestrator.Queue.test_restart_and_auto_retry_bound) ... ok
+test_unregistered_receive_and_unsupported_view (test_orchestrator.Queue.test_unregistered_receive_and_unsupported_view) ... ok
+test_explicit_view_and_registered_manifest (test_orthanc_bridge.Bridge.test_explicit_view_and_registered_manifest) ... ok
+test_only_local_and_safe_ids (test_orthanc_bridge.Bridge.test_only_local_and_safe_ids) ... ok
+test_source_guard (test_orthanc_bridge.Bridge.test_source_guard) ... ok
+test_reject_real_identity (test_pipeline.Pipeline.test_reject_real_identity) ... ok
+test_roundtrip (test_pipeline.Pipeline.test_roundtrip) ... ok
+test_identity_and_geometry (test_research_cbct.ResearchTests.test_identity_and_geometry) ... ok
+test_layers_independent (test_research_cbct.ResearchTests.test_layers_independent) ... ok
+test_overlap_metric (test_research_cbct.ResearchTests.test_overlap_metric) ... ok
+test_reject_unpinned_source (test_research_cbct.ResearchTests.test_reject_unpinned_source) ... ok
+test_fdi_mapping_and_mask_fusion (test_toothseg.ToothSegTests.test_fdi_mapping_and_mask_fusion) ... ok
+test_missing_checkpoint (test_toothseg.ToothSegTests.test_missing_checkpoint) ... ok
+test_geometry_and_instance_coverage (test_v1_research.V1Research.test_geometry_and_instance_coverage) ... ok
+test_report_no_clinical_claim (test_v1_research.V1Research.test_report_no_clinical_claim) ... ok
+test_stl_region_counts (test_v1_research.V1Research.test_stl_region_counts) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 9.063s
+
+OK
+
+--- VIEWER ---
+WebGL/MPR Chromium : 13 régions, 9 classes, ratio 115/172, navigation toutes coupes, export JSON, responsive, aucune erreur JavaScript.

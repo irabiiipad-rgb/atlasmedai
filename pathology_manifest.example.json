@@ -1,0 +1,9 @@
+{
+  "clinical_use": false,
+  "data_kind": "authorized_research",
+  "dataset": "REPLACE_WITH_AUTHORIZED_DATASET",
+  "rights_reference": "",
+  "research_training_authorized": false,
+  "class": "periapical_lesion_3d",
+  "cases": []
+}

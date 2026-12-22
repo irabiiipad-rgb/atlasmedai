@@ -1,0 +1,1 @@
+PASS: joint viewport, 32 positions, actual candidate counts, synced region focus, review progress, next FDI, auto quality queue, JSON export, MPR distance; no JS errors

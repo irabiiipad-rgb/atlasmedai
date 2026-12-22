@@ -1,0 +1,2 @@
+# Install appropriate torch/torchvision separately from official PyTorch index.
+ultralytics==8.3.228

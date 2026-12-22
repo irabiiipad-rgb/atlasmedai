@@ -1,0 +1,81 @@
+test_checkpoint_hash_rejects_unrecognized_file (test_caries.CariesTests.test_checkpoint_hash_rejects_unrecognized_file) ... ok
+test_explicit_view_and_patient_guard (test_caries.CariesTests.test_explicit_view_and_patient_guard) ... ok
+test_mask_and_dicom_roundtrip (test_caries.CariesTests.test_mask_and_dicom_roundtrip) ... ok
+test_mask_shape_and_scores_guard (test_caries.CariesTests.test_mask_shape_and_scores_guard) ... ok
+test_no_detection_is_not_negative (test_caries.CariesTests.test_no_detection_is_not_negative) ... ok
+test_mask_import (test_extended.Extended.test_mask_import) ... ok
+test_pano_source_binding (test_extended.Extended.test_pano_source_binding) ... ok
+test_seg_and_sr_roundtrip (test_extended.Extended.test_seg_and_sr_roundtrip) ... ok
+test_wrong_geometry_and_count_rejected (test_extended.Extended.test_wrong_geometry_and_count_rejected) ... ok
+test_complete_manifest_and_duplicate (test_orchestrator.Queue.test_complete_manifest_and_duplicate) ... /home/agent/.local/lib/python3.12/site-packages/pynetdicom/transport.py:449: ResourceWarning: unclosed <socket.socket fd=4, family=2, type=1, proto=0, laddr=('0.0.0.0', 46121)>
+  self.socket = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_dashboard_http (test_orchestrator.Queue.test_dashboard_http) ... ok
+test_restart_and_auto_retry_bound (test_orchestrator.Queue.test_restart_and_auto_retry_bound) ... ok
+test_unregistered_receive_and_unsupported_view (test_orchestrator.Queue.test_unregistered_receive_and_unsupported_view) ... ok
+test_reject_real_identity (test_pipeline.Pipeline.test_reject_real_identity) ... ok
+test_roundtrip (test_pipeline.Pipeline.test_roundtrip) ... ok
+test_fdi_mapping_and_mask_fusion (test_toothseg.ToothSegTests.test_fdi_mapping_and_mask_fusion) ... ok
+test_missing_checkpoint (test_toothseg.ToothSegTests.test_missing_checkpoint) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 8.257s
+
+OK
+
+--- DEMO MODELES REELS ---
+Overriding model.yaml nc=80 with nc=2
+/home/agent/.local/lib/python3.12/site-packages/nnunetv2/utilities/plans_handling/plans_handler.py:37: UserWarning: Detected old nnU-Net plans format. Attempting to reconstruct network architecture parameters. If this fails, rerun nnUNetv2_plan_experiment for your dataset. If you use a custom architecture, please downgrade nnU-Net to the version you implemented this or update your implementation + plans.
+  warnings.warn("Detected old nnU-Net plans format. Attempting to reconstruct network architecture "
+nnUNet_raw is not defined and nnU-Net can only be used on data for which preprocessed files are already present on your system. nnU-Net cannot be used for experiment planning and preprocessing like this. If this is not intended, please read documentation/setting_up_paths.md for information on how to set this up properly.
+nnUNet_preprocessed is not defined and nnU-Net can not be used for preprocessing or training. If this is not intended, please read documentation/setting_up_paths.md for information on how to set this up.
+nnUNet_results is not defined and nnU-Net cannot be used for training or inference. If this is not intended behavior, please read documentation/setting_up_paths.md for information on how to set this up.
+perform_everything_on_device=True is only supported for cuda devices! Setting this to False
+preprocessing
+old shape: (128, 12, 128), new_shape: [142  19 142], old_spacing: [np.float64(0.5), np.float64(0.5), np.float64(0.5)], new_spacing: [0.4492189884185791, 0.31200000643730164, 0.4492189884185791], fn_data: functools.partial(<function resample_data_or_seg_to_shape at 0x7f82db14ab60>, is_seg=False, order=3, order_z=0, force_separate_z=None)
+predicting
+Input shape: torch.Size([1, 142, 19, 142])
+step_size: 0.5
+mirror_axes: None
+n_steps 4, image size is torch.Size([142, 160, 142]), tile_size [128, 160, 112], tile_step_size 0.5
+steps:
+[[0, 14], [0], [0, 30]]
+move image to device cpu
+preallocating results arrays on device cpu
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:06<00:19,  6.35s/it] 50%|█████     | 2/4 [00:12<00:12,  6.02s/it] 75%|███████▌  | 3/4 [00:17<00:05,  5.94s/it]100%|██████████| 4/4 [00:23<00:00,  5.82s/it]100%|██████████| 4/4 [00:23<00:00,  5.90s/it]
+Prediction done
+resampling to original shape
+{
+  "jobs": [
+    {
+      "route": "2D bitewing \u2192 Caries AI",
+      "state": "delivered",
+      "outputs": 2,
+      "attempts": 1,
+      "returns": 2,
+      "elapsed": 2.157
+    },
+    {
+      "route": "CT \u2192 DentalSegmentator",
+      "state": "delivered",
+      "outputs": 14,
+      "attempts": 1,
+      "returns": 2,
+      "elapsed": 32.161
+    }
+  ],
+  "objects": 16,
+  "retry_preserves_uids": true
+}
+
+--- SERVICE AUTONOME / API ---
+{
+  "cli_job": "89206b23ab1c40ee951e44d7fe086cca",
+  "worker_state": "delivered",
+  "route": "2D bitewing \u2192 Caries AI",
+  "delivered_objects": 2,
+  "live_api_verified": true
+}
+Overriding model.yaml nc=80 with nc=2
+

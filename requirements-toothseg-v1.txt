@@ -1,0 +1,7 @@
+nnunetv2==2.6.2
+scipy>=1.13
+nibabel>=5.3
+acvl-utils
+pandas
+# Installer PyTorch adapté au CPU/GPU séparément puis respecter les versions
+# du dépôt ToothSeg ; voir V1_RESEARCH.md.

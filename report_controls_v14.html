@@ -1,0 +1,33 @@
+<section class="box" id="measurePanel" style="margin-top:12px">
+  <h2>Mesures anatomiques</h2>
+  <p class="muted">Sélectionner 2 points pour une distance ou 3 points pour un angle (le deuxième point est le sommet). Coordonnées physiques LPS en mm. Mesures techniques non validées.</p>
+  <div class="actionbar"><button id="measureDistance">Distance 3D</button><button id="measureAngle">Angle 3D</button><button id="measureCancel">Annuler les points</button><span id="measureStatus" role="status"></span></div>
+  <div id="measureList"></div>
+</section>
+<section class="box" id="reportPanel" style="margin-top:12px">
+  <h2>Rapport dentaire structuré</h2>
+  <p class="muted">32 positions FDI. Prédictions anatomiques non validées ; une case non prédite ne signifie pas dent absente. Pas de détection pathologique réelle. Les repères artificiels sont exclus des observations.</p>
+  <div id="autoSummary" class="auto-summary"></div><div id="odontogramV14" class="odontogram"></div><p class="muted">Vert : région candidate · Orange : ambiguïté FDI · Gris : non prédite / non évaluée</p>
+  <div class="reportgrid">
+    <div>
+      <h3 id="toothTitle">Dent sélectionnée</h3><div id="toothEvidence"></div>
+      <label class="formlabel">Statut de revue manuelle<select id="reviewStatus"><option value="not_reviewed">Non revue</option><option value="reviewed_for_research">Revue de recherche</option><option value="not_assessable">Non évaluable</option></select></label>
+      <div id="manualCategories"></div><label class="formlabel">Observation saisie (facultative)<textarea id="toothNote" maxlength="1200" placeholder="Observation manuelle, non issue de l’IA"></textarea></label>
+      <label class="formlabel">Priorité définie par le praticien<select id="toothPriority"><option value="unset">Non définie</option><option value="routine">Revue de routine</option><option value="priority">Revue prioritaire</option></select></label>
+      <button id="saveTooth">Enregistrer la fiche</button> <button id="saveNextTooth">Enregistrer et passer au suivant</button>
+    </div>
+    <div>
+      <h3>Synthèse du dossier</h3><p class="muted">Les rubriques pathologiques sont saisies manuellement ; elles ne sont jamais renseignées par les repères artificiels.</p><div id="reviewSummary"></div>
+      <label class="formlabel">Notes globales<textarea id="globalNote" maxlength="2000" placeholder="Contexte et observations manuelles"></textarea></label>
+      <button id="printReport">Imprimer / enregistrer en PDF</button> <button id="downloadV14">Exporter JSON structuré</button>
+    </div>
+  </div>
+</section>
+<section class="box" id="planPanel" style="margin-top:12px">
+  <h2>Assistance à la préparation du plan</h2>
+  <p class="muted">La liste organise les tâches de revue choisies par l’utilisateur. Le praticien peut saisir ses propres actes envisagés ou suivis. Aucun acte, diagnostic ou traitement n’est proposé automatiquement à partir de ces images.</p>
+  <div class="actionbar"><button id="addReviewTask">Ajouter une tâche pour la dent sélectionnée</button><button id="buildReviewTasks">Préparer la liste des revues prioritaires</button></div>
+  <p id="autoQueueInfo" class="muted"></p><button id="prepareTechQueue">Compléter les contrôles techniques</button><div id="planItems"></div>
+  <div class="validation"><h3>Attestation de revue (simulation locale)</h3><label class="formlabel">Identifiant du relecteur de recherche<input id="reviewer" maxlength="120" placeholder="Identifiant de test, pas de données personnelles"></label><label class="accept"><input type="checkbox" id="ack"> J’ai relu toutes les tâches et comprends que ce dossier de recherche ne constitue pas un plan clinique.</label><button id="approvePlan" disabled>Attester la revue de recherche</button><div id="planState" role="status">Brouillon non validé.</div></div>
+</section>
+<div id="printSnapshot" hidden></div>

@@ -1,0 +1,7 @@
+pydicom==3.0.2
+pynetdicom==3.0.4
+SimpleITK==2.6.0
+numpy>=1.26,<3
+Pillow>=10,<13
+highdicom==0.29.1
+scikit-image>=0.25,<0.27

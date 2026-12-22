@@ -1,0 +1,13 @@
+{
+  "receive_port":11112,
+  "source_aet":"TEST_PACS",
+  "pacs_port":11113,
+  "pacs_aet":"TEST_PACS",
+  "dashboard_port":8080,
+  "device":"cpu",
+  "ct_demo":false,
+  "dental_model":"/absolute/path/Dataset111_453CT/nnUNetTrainer__nnUNetPlans__3d_fullres",
+  "caries_weights":"/absolute/path/best.pt",
+  "auto_retry_seconds":30,
+  "max_return_attempts":3
+}
